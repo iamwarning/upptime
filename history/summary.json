@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/jorgel.io.ico",
     "slug": "jorgel-inc",
     "status": "up",
-    "uptime": "63.11%",
+    "uptime": "63.13%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "65.76%",
+    "uptimeYear": "66.03%",
     "time": 205,
-    "timeDay": 287,
-    "timeWeek": 274,
-    "timeMonth": 237,
+    "timeDay": 188,
+    "timeWeek": 262,
+    "timeMonth": 236,
     "timeYear": 183,
     "dailyMinutesDown": {
       "2026-05-06": 242,
@@ -139,8 +139,7 @@
       "2026-01-06": 1440,
       "2026-01-05": 1440,
       "2026-01-04": 1440,
-      "2026-01-03": 1440,
-      "2026-01-02": 1440
+      "2026-01-03": 1440
     }
   }
 ]
